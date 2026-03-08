@@ -1,0 +1,157 @@
+[
+  {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "name": "TD Community Leadership Scholarship",
+    "amount": 70000,
+    "deadline": "2026-01-31T23:59:59Z",
+    "minGPA": 3.7,
+    "incomeLimit": 120000,
+    "field": "Any field",
+    "description": "For Canadian students who have shown exceptional community leadership and are pursuing post-secondary studies at a recognized institution.",
+    "requiredActions": [
+      "Online application",
+      "Transcript",
+      "Community leadership essay",
+      "Two reference letters"
+    ]
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222222",
+    "name": "Schulich Leader Scholarship",
+    "amount": 100000,
+    "deadline": "2026-02-15T23:59:59Z",
+    "minGPA": 3.8,
+    "incomeLimit": 150000,
+    "field": "STEM",
+    "description": "Prestigious entrance scholarship for students pursuing STEM degrees at participating Canadian universities.",
+    "requiredActions": [
+      "Nomination from school",
+      "STEM-focused personal statement",
+      "Resume",
+      "Academic transcript"
+    ]
+  },
+  {
+    "id": "33333333-3333-3333-3333-333333333333",
+    "name": "RBC Future Launch Scholarship",
+    "amount": 1500,
+    "deadline": "2026-03-01T23:59:59Z",
+    "minGPA": 2.5,
+    "incomeLimit": 120000,
+    "field": "Any field",
+    "description": "Supports youth aged 15–29 who are improving their community and investing in their own learning.",
+    "requiredActions": [
+      "Online application",
+      "Short answer responses",
+      "Proof of enrollment or intent"
+    ]
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444444",
+    "name": "Loran Scholarship",
+    "amount": 100000,
+    "deadline": "2025-10-12T23:59:59Z",
+    "minGPA": 3.7,
+    "incomeLimit": 120000,
+    "field": "Any field",
+    "description": "A national award recognizing character, service, and leadership potential for students entering undergraduate studies.",
+    "requiredActions": [
+      "Detailed online application",
+      "Teacher reference",
+      "Community reference",
+      "Regional interviews"
+    ]
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555555555",
+    "name": "Terry Fox Humanitarian Award",
+    "amount": 28000,
+    "deadline": "2026-02-01T23:59:59Z",
+    "minGPA": 3.0,
+    "incomeLimit": 100000,
+    "field": "Any field",
+    "description": "For young Canadians who demonstrate courage and humanitarian service while pursuing post-secondary education.",
+    "requiredActions": [
+      "Application form",
+      "Personal essay",
+      "Two reference letters",
+      "Proof of Canadian citizenship"
+    ]
+  },
+  {
+    "id": "66666666-6666-6666-6666-666666666666",
+    "name": "Prospecto STEM Excellence Award",
+    "amount": 5000,
+    "deadline": "2026-05-15T23:59:59Z",
+    "minGPA": 3.7,
+    "incomeLimit": 85000,
+    "field": "STEM",
+    "description": "For Ontario high school students entering a STEM program with strong academic performance and community impact.",
+    "requiredActions": [
+      "Transcript",
+      "Short essay",
+      "One reference letter"
+    ]
+  },
+  {
+    "id": "77777777-7777-7777-7777-777777777777",
+    "name": "Indspire Post-Secondary Bursary",
+    "amount": 4000,
+    "deadline": "2026-06-01T23:59:59Z",
+    "minGPA": 2.5,
+    "incomeLimit": 120000,
+    "field": "Any field",
+    "description": "Financial assistance for First Nations, Inuit, and Métis students pursuing post-secondary education.",
+    "requiredActions": [
+      "Proof of Indigenous identity",
+      "Transcript",
+      "Budget form"
+    ]
+  },
+  {
+    "id": "88888888-8888-8888-8888-888888888888",
+    "name": "Scotiabank National Scholarship",
+    "amount": 5000,
+    "deadline": "2026-08-15T23:59:59Z",
+    "minGPA": 3.0,
+    "incomeLimit": 130000,
+    "field": "Business",
+    "description": "For students pursuing business, commerce, or related fields at a Canadian institution.",
+    "requiredActions": [
+      "Application form",
+      "Essay on financial literacy",
+      "Transcript"
+    ]
+  },
+  {
+    "id": "99999999-9999-9999-9999-999999999999",
+    "name": "CIBC Youthvision Scholarship",
+    "amount": 16000,
+    "deadline": "2026-05-01T23:59:59Z",
+    "minGPA": 2.8,
+    "incomeLimit": 100000,
+    "field": "Any field",
+    "description": "Supports youth involved with Big Brothers Big Sisters or YMCA academies to pursue post-secondary education.",
+    "requiredActions": [
+      "Proof of program participation",
+      "Transcript",
+      "Personal statement"
+    ]
+  },
+  {
+    "id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "name": "Canada Engineering Access Scholarship",
+    "amount": 3000,
+    "deadline": "2026-09-30T23:59:59Z",
+    "minGPA": 3.3,
+    "incomeLimit": 90000,
+    "field": "Engineering",
+    "description": "For students entering engineering programs who face financial barriers and are underrepresented in the field.",
+    "requiredActions": [
+      "Engineering program proof of admission",
+      "Transcript",
+      "Equity and access statement"
+    ]
+  }
+]
+

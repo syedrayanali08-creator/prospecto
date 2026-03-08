@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS user_profiles (
+    id SERIAL PRIMARY KEY,
+    user_id UUID UNIQUE NOT NULL,
+    name VARCHAR(255),
+    school VARCHAR(255),
+    grade VARCHAR(50),
+    graduation_year INT,
+    gpa NUMERIC(4, 2),
+    intended_major VARCHAR(255),
+    family_income NUMERIC(15, 2),
+    financial_need VARCHAR(255),
+    extracurriculars TEXT,
+    leadership_roles TEXT,
+    personal_story TEXT,
+    leadership_essay TEXT,
+    community_impact TEXT,
+    career_goals TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
